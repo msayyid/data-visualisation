@@ -1,0 +1,1001 @@
+EmployeeID,Gender,Age,Education,JobTitle,Department,Company,YearsExperience,Performance_Rating,Salary
+1,Male,38,PhD,Data Scientist,Research,ConsultCo,3,4,148748.26
+2,Female,30,Master,Sales Representative,Operations,Analytics Inc,28,3,149562.76
+3,Male,54,Master,Sales Representative,Marketing,ConsultCo,33,2,175058.58
+4,Male,41,Bachelor,Sales Representative,IT,FinGroup,12,1,113580.93
+5,Male,34,Bachelor,Marketing Manager,Research,Research Labs,8,4,106964.12
+6,Female,49,High School,Sales Representative,Finance,ConsultCo,30,5,190461.97
+7,Male,50,Master,Product Manager,IT,ConsultCo,6,3,167012.47
+8,Male,34,Master,Software Engineer,HR,SalesForce,3,1,92804.92
+9,Male,56,Bachelor,Sales Representative,Finance,Research Labs,18,5,145069.53
+10,Female,27,Bachelor,Research Scientist,IT,ConsultCo,29,5,174948.38
+11,Male,39,Bachelor,Research Scientist,Sales,MarketPro,30,2,190597.91
+12,Male,26,Master,Marketing Manager,Operations,DataSys,34,2,161941.03
+13,Male,46,Bachelor,Product Manager,Sales,Analytics Inc,20,1,141916.71
+14,Male,23,Bachelor,Software Engineer,Engineering,MarketPro,30,5,174474.48
+15,Female,31,Bachelor,Data Scientist,Engineering,TechCorp,18,2,124626.87
+16,Male,51,Bachelor,Business Analyst,IT,MarketPro,30,3,150779.66
+17,Female,26,Master,Software Engineer,Sales,SalesForce,31,3,189277.81
+18,Female,54,Bachelor,Business Analyst,Research,SalesForce,1,5,148086.66
+19,Female,22,Master,Financial Analyst,Finance,ConsultCo,9,2,123876.29
+20,Male,39,Bachelor,Business Analyst,Sales,MarketPro,1,1,116247.41
+21,Female,53,Bachelor,HR Manager,Engineering,SalesForce,1,1,128411.08
+22,Male,32,Bachelor,Research Scientist,Sales,DataSys,23,1,126176.45
+23,Female,42,Bachelor,Product Manager,Research,Research Labs,16,3,140207.87
+24,Female,47,Bachelor,Project Manager,Sales,MarketPro,31,2,152229.49
+25,Female,46,Bachelor,Marketing Manager,Finance,Analytics Inc,15,2,124383.65
+26,Female,43,Master,HR Manager,HR,DataSys,15,3,169135.57
+27,Female,48,Bachelor,Business Analyst,Research,ConsultCo,38,1,216110.17
+28,Female,34,Master,Sales Representative,Engineering,Research Labs,30,1,200280.72
+29,Female,54,PhD,Product Manager,Finance,Analytics Inc,23,5,215524.46
+30,Female,55,Master,HR Manager,Sales,ConsultCo,0,4,126677.88
+31,Male,62,Bachelor,Marketing Manager,Sales,Analytics Inc,10,2,128023.54
+32,Male,56,Bachelor,Research Scientist,HR,ConsultCo,20,2,186773.3
+33,Female,22,Bachelor,Product Manager,Engineering,Analytics Inc,3,2,101087.25
+34,Female,42,Bachelor,Marketing Manager,Engineering,Research Labs,6,4,140340.08
+35,Female,27,High School,Financial Analyst,Marketing,DataSys,25,5,169112.89
+36,Male,49,Bachelor,Financial Analyst,Engineering,Analytics Inc,11,4,163277.94
+37,Female,38,Bachelor,Marketing Manager,HR,Analytics Inc,30,1,184806.68
+38,Male,26,Master,HR Manager,Operations,FinGroup,16,1,109390.58
+39,Male,52,Master,Product Manager,Marketing,MarketPro,32,2,215405.62
+40,Male,26,Master,HR Manager,Marketing,Research Labs,10,3,149384.68
+41,Male,59,Bachelor,Data Scientist,Sales,ConsultCo,27,2,167345.09
+42,Male,24,Bachelor,Business Analyst,Sales,Research Labs,31,3,170044.8
+43,Female,44,Master,Data Scientist,Engineering,SalesForce,0,4,124039.09
+44,Female,58,Bachelor,Financial Analyst,Marketing,ConsultCo,27,1,209424.35
+45,Female,58,Bachelor,Research Scientist,IT,Research Labs,6,3,117938.57
+46,Female,31,Bachelor,Software Engineer,Sales,DataSys,1,4,116606.64
+47,Female,31,Bachelor,Business Analyst,HR,ConsultCo,23,1,123057.4
+48,Male,40,Bachelor,Financial Analyst,IT,ConsultCo,3,3,131271.46
+49,Female,38,Bachelor,HR Manager,Sales,Research Labs,18,2,125331.28
+50,Female,42,Master,HR Manager,Research,ConsultCo,25,2,153794.37
+51,Male,35,Master,HR Manager,Research,FinGroup,10,2,134696.02
+52,Female,30,PhD,Research Scientist,Sales,MarketPro,39,4,242514.27
+53,Male,22,Bachelor,Data Scientist,Marketing,ConsultCo,10,2,99084.8
+54,Female,34,Bachelor,Software Engineer,Operations,MarketPro,2,5,105496.61
+55,Male,25,Bachelor,HR Manager,Operations,Research Labs,11,1,123602.16
+56,Female,22,Master,Project Manager,Marketing,Analytics Inc,2,4,116028.75
+57,Female,61,Master,Business Analyst,Finance,TechCorp,26,2,224789.81
+58,Male,53,Bachelor,Product Manager,Operations,TechCorp,1,1,103037.5
+59,Male,55,High School,Project Manager,Research,Analytics Inc,15,3,158755.67
+60,Male,49,Bachelor,Software Engineer,HR,Analytics Inc,1,2,108071.35
+61,Male,52,Master,Research Scientist,Marketing,Analytics Inc,29,1,159600.27
+62,Male,29,Master,Software Engineer,Engineering,DataSys,19,5,173886.23
+63,Male,60,PhD,Product Manager,Research,TechCorp,37,3,237581.51
+64,Male,47,Master,Business Analyst,HR,Analytics Inc,27,5,215978.47
+65,Male,55,PhD,Product Manager,HR,DataSys,24,1,173671.59
+66,Female,24,Bachelor,Marketing Manager,Marketing,SalesForce,31,5,167441.26
+67,Female,33,PhD,Business Analyst,HR,ConsultCo,9,1,130857.66
+68,Male,22,Bachelor,Software Engineer,Marketing,DataSys,39,1,196949.9
+69,Female,26,PhD,HR Manager,Operations,TechCorp,32,5,178795.42
+70,Female,51,Master,Software Engineer,Sales,Research Labs,12,1,137689.03
+71,Female,51,PhD,Software Engineer,Research,SalesForce,36,2,200607.51
+72,Female,38,Bachelor,Business Analyst,Finance,TechCorp,15,1,136436.41
+73,Male,44,Master,Marketing Manager,Sales,ConsultCo,21,4,158563.52
+74,Female,36,Master,Software Engineer,Research,DataSys,19,1,173751.28
+75,Male,58,Master,Project Manager,Marketing,FinGroup,26,4,181254.85
+76,Female,42,Bachelor,Financial Analyst,Research,MarketPro,15,1,158690.7
+77,Female,35,Bachelor,Sales Representative,Operations,ConsultCo,33,1,139670.74
+78,Female,23,Bachelor,Sales Representative,Marketing,TechCorp,31,5,180646.26
+79,Male,32,Bachelor,Software Engineer,Sales,Analytics Inc,25,2,176744.72
+80,Female,60,PhD,Project Manager,Engineering,DataSys,24,2,171764.96
+81,Male,59,Bachelor,HR Manager,Engineering,Analytics Inc,1,3,161476.99
+82,Female,55,High School,Research Scientist,IT,Analytics Inc,11,5,149135.31
+83,Male,59,Bachelor,Research Scientist,IT,Analytics Inc,39,5,261579.5
+84,Female,55,Bachelor,Business Analyst,Research,Analytics Inc,8,2,150972.65
+85,Male,39,Master,Sales Representative,Engineering,Analytics Inc,11,5,143619.02
+86,Male,51,Master,Software Engineer,Marketing,SalesForce,25,2,158433.1
+87,Female,36,Bachelor,Research Scientist,HR,TechCorp,8,5,126244.68
+88,Male,48,Master,Software Engineer,Marketing,ConsultCo,9,1,118046.18
+89,Female,55,Master,Business Analyst,HR,TechCorp,31,2,168936.8
+90,Female,59,Bachelor,Sales Representative,Sales,ConsultCo,33,2,164163.51
+91,Female,54,High School,Product Manager,Finance,MarketPro,19,4,157006.74
+92,Female,45,High School,Financial Analyst,HR,DataSys,38,5,219173.34
+93,Female,36,Master,Financial Analyst,Engineering,FinGroup,1,5,113921.61
+94,Female,51,Bachelor,Research Scientist,Marketing,SalesForce,0,2,103107.51
+95,Female,63,Master,Financial Analyst,Sales,DataSys,35,1,219933.29
+96,Female,38,Bachelor,Product Manager,Engineering,SalesForce,23,1,130952.11
+97,Female,26,Bachelor,Software Engineer,Sales,ConsultCo,26,1,119983.29
+98,Female,50,Bachelor,Business Analyst,Finance,TechCorp,1,5,118743.3
+99,Female,25,Bachelor,Product Manager,Operations,Analytics Inc,30,4,192966.27
+100,Male,31,PhD,Business Analyst,Marketing,MarketPro,13,2,165902.51
+101,Male,38,Master,Business Analyst,Research,MarketPro,1,3,117703.23
+102,Female,31,Master,Sales Representative,Marketing,Research Labs,28,4,188032.11
+103,Female,38,Bachelor,Software Engineer,IT,FinGroup,14,3,143102.35
+104,Female,41,Bachelor,Project Manager,Finance,MarketPro,11,4,153131.51
+105,Female,45,Bachelor,Financial Analyst,Marketing,Analytics Inc,36,1,195298.46
+106,Female,26,High School,Project Manager,IT,TechCorp,27,5,162981.51
+107,Female,55,Bachelor,Sales Representative,Research,FinGroup,19,3,152282.01
+108,Female,27,PhD,Business Analyst,HR,ConsultCo,38,4,165567.32
+109,Female,23,Master,Research Scientist,Sales,DataSys,23,5,161085.18
+110,Male,34,Bachelor,Financial Analyst,Research,ConsultCo,20,3,172302.04
+111,Female,64,Master,Financial Analyst,Engineering,Analytics Inc,9,2,166503.42
+112,Male,64,Bachelor,Software Engineer,Finance,Analytics Inc,13,4,192602.59
+113,Female,32,PhD,Marketing Manager,HR,MarketPro,36,2,232150.05
+114,Female,44,High School,Data Scientist,Engineering,FinGroup,17,1,115104.38
+115,Male,37,Bachelor,Data Scientist,Engineering,TechCorp,23,2,164736.79
+116,Female,52,Bachelor,Data Scientist,Finance,ConsultCo,13,2,158318.18
+117,Male,32,Master,Marketing Manager,HR,Research Labs,33,4,224092.65
+118,Female,37,High School,Software Engineer,Operations,ConsultCo,11,1,136143.39
+119,Female,29,Bachelor,Marketing Manager,Engineering,SalesForce,21,2,151528.67
+120,Male,25,Master,Data Scientist,Engineering,SalesForce,5,5,116667.97
+121,Female,61,Master,Sales Representative,HR,TechCorp,35,3,241795.22
+122,Male,25,Master,Product Manager,Marketing,TechCorp,35,2,147492.04
+123,Female,46,Bachelor,Business Analyst,Engineering,SalesForce,21,1,170178.8
+124,Male,24,Master,Marketing Manager,Sales,Research Labs,13,2,151330.2
+125,Male,53,High School,Software Engineer,HR,FinGroup,15,3,141063.74
+126,Female,24,Bachelor,Software Engineer,Engineering,SalesForce,35,1,167308.4
+127,Female,48,Bachelor,Project Manager,Finance,TechCorp,24,4,171082.05
+128,Male,50,High School,Product Manager,Research,MarketPro,31,1,162842.71
+129,Female,53,Bachelor,Research Scientist,Sales,DataSys,32,4,182057.23
+130,Female,40,PhD,Financial Analyst,IT,Research Labs,35,1,215446.11
+131,Female,42,Bachelor,Data Scientist,IT,Analytics Inc,19,3,182042.95
+132,Male,26,Bachelor,Research Scientist,Research,Research Labs,17,3,158800.55
+133,Male,39,PhD,Project Manager,IT,MarketPro,37,1,172242.68
+134,Male,49,Bachelor,Data Scientist,Research,MarketPro,2,2,141437.39
+135,Male,63,Master,Product Manager,Engineering,Analytics Inc,22,3,210234.73
+136,Male,43,Bachelor,Project Manager,Sales,ConsultCo,31,4,166709.97
+137,Male,42,Master,Data Scientist,Sales,TechCorp,15,4,133960.04
+138,Male,27,Bachelor,Product Manager,Marketing,SalesForce,4,5,108863.87
+139,Male,22,Bachelor,HR Manager,Research,ConsultCo,3,4,125807.4
+140,Male,26,High School,Research Scientist,Sales,FinGroup,20,5,148511.28
+141,Female,62,Bachelor,Research Scientist,Marketing,Research Labs,39,1,223126.48
+142,Male,33,Master,Financial Analyst,HR,Analytics Inc,13,1,120983.37
+143,Female,47,Bachelor,Product Manager,Marketing,Research Labs,38,1,204497.99
+144,Female,55,Master,Marketing Manager,Finance,ConsultCo,30,2,158193.48
+145,Female,35,Bachelor,HR Manager,Operations,MarketPro,13,2,124466.84
+146,Male,47,High School,Sales Representative,Engineering,SalesForce,5,5,138692.58
+147,Male,48,Bachelor,Data Scientist,HR,Research Labs,11,4,128765.79
+148,Male,30,Bachelor,HR Manager,Operations,FinGroup,15,4,158088.2
+149,Male,47,Bachelor,Product Manager,Operations,MarketPro,16,1,128737.8
+150,Female,43,Bachelor,Business Analyst,HR,FinGroup,22,3,171867.82
+151,Male,51,Master,Data Scientist,Finance,SalesForce,13,2,151046.38
+152,Male,64,Bachelor,Software Engineer,Marketing,Research Labs,6,2,151608.95
+153,Male,38,PhD,Research Scientist,Engineering,DataSys,31,1,155951.34
+154,Male,47,Bachelor,Product Manager,Marketing,ConsultCo,14,2,116980.94
+155,Male,57,Bachelor,Software Engineer,Sales,Research Labs,16,1,179229.17
+156,Female,22,Master,Financial Analyst,Marketing,ConsultCo,33,5,166136.92
+157,Male,29,Master,Project Manager,IT,SalesForce,4,4,143239.59
+158,Female,56,Bachelor,Sales Representative,HR,Research Labs,26,3,219552.44
+159,Male,36,Bachelor,Sales Representative,Engineering,ConsultCo,22,4,141531.6
+160,Female,43,Bachelor,Software Engineer,Marketing,Analytics Inc,39,4,182119.73
+161,Male,35,Master,Research Scientist,Engineering,ConsultCo,13,5,166162.45
+162,Male,47,Master,Financial Analyst,Engineering,Research Labs,14,2,183857.82
+163,Female,49,Bachelor,Business Analyst,Sales,TechCorp,32,3,219269.24
+164,Female,44,PhD,Research Scientist,Sales,Research Labs,30,2,194223.14
+165,Female,35,PhD,HR Manager,HR,Research Labs,34,4,226962.95
+166,Male,45,Master,Sales Representative,Finance,ConsultCo,16,1,129853.35
+167,Female,23,PhD,HR Manager,IT,FinGroup,27,4,210802.62
+168,Male,47,Bachelor,Data Scientist,Operations,DataSys,18,2,181418.42
+169,Male,35,Bachelor,Marketing Manager,Engineering,FinGroup,22,4,137613.16
+170,Female,28,Bachelor,Product Manager,Finance,ConsultCo,31,1,142564.23
+171,Female,24,Bachelor,Financial Analyst,Operations,FinGroup,39,5,157091.59
+172,Male,44,Master,Research Scientist,Operations,MarketPro,12,2,134485.68
+173,Male,64,High School,Sales Representative,IT,TechCorp,19,4,193737.76
+174,Female,39,Bachelor,HR Manager,HR,FinGroup,34,2,168384.74
+175,Female,59,Bachelor,Project Manager,Operations,Analytics Inc,4,5,126974.54
+176,Female,56,Bachelor,Data Scientist,IT,SalesForce,8,4,142407.31
+177,Male,36,High School,Product Manager,Operations,Analytics Inc,28,4,193193.64
+178,Male,46,Bachelor,Product Manager,Engineering,SalesForce,5,2,132536.05
+179,Male,58,Master,Research Scientist,Engineering,Research Labs,24,2,179762.37
+180,Male,49,Bachelor,Financial Analyst,Research,MarketPro,30,1,150791.08
+181,Male,31,Bachelor,Business Analyst,Finance,TechCorp,21,5,188726.37
+182,Male,60,High School,Project Manager,Marketing,Analytics Inc,1,1,132015.73
+183,Female,38,High School,Research Scientist,IT,TechCorp,4,4,105860.55
+184,Male,60,Bachelor,HR Manager,Sales,Analytics Inc,26,2,150701.0
+185,Male,43,High School,Marketing Manager,IT,Research Labs,24,4,132446.69
+186,Male,47,Master,Software Engineer,Marketing,SalesForce,7,4,128070.84
+187,Female,46,PhD,Business Analyst,Finance,DataSys,0,3,145555.35
+188,Male,38,Bachelor,Financial Analyst,Sales,MarketPro,19,3,176897.31
+189,Male,34,Master,Data Scientist,Marketing,Analytics Inc,22,4,167781.16
+190,Female,41,Bachelor,Business Analyst,Research,Analytics Inc,31,2,196731.83
+191,Male,46,Master,Sales Representative,Sales,Research Labs,10,4,152623.33
+192,Male,25,Bachelor,Financial Analyst,Engineering,MarketPro,38,3,190684.28
+193,Male,31,Bachelor,Marketing Manager,Marketing,SalesForce,23,2,160634.12
+194,Male,24,Bachelor,Sales Representative,IT,SalesForce,10,4,107828.6
+195,Male,62,Master,Business Analyst,Sales,Analytics Inc,28,5,201175.61
+196,Female,39,Bachelor,Software Engineer,Research,DataSys,25,5,183556.23
+197,Female,57,Master,Software Engineer,IT,DataSys,15,4,146605.32
+198,Female,43,High School,Marketing Manager,Operations,TechCorp,34,2,161529.35
+199,Male,55,Bachelor,Product Manager,Sales,MarketPro,19,4,175408.12
+200,Male,29,Master,Project Manager,Sales,MarketPro,2,4,147414.25
+201,Male,61,Bachelor,Data Scientist,Research,SalesForce,0,3,134614.63
+202,Female,40,PhD,Product Manager,Operations,TechCorp,0,5,163331.29
+203,Male,63,Bachelor,Software Engineer,Marketing,Research Labs,16,3,165380.58
+204,Male,62,Master,Software Engineer,HR,MarketPro,1,3,166664.89
+205,Female,58,PhD,HR Manager,Marketing,TechCorp,28,4,222167.51
+206,Male,27,High School,Sales Representative,Operations,TechCorp,19,3,150102.96
+207,Female,47,Master,Business Analyst,Finance,Analytics Inc,5,5,146585.31
+208,Female,55,Bachelor,Data Scientist,IT,SalesForce,7,3,150007.93
+209,Female,27,Master,Marketing Manager,Research,TechCorp,28,5,187257.33
+210,Male,58,PhD,Business Analyst,Marketing,ConsultCo,32,3,209828.84
+211,Male,54,Master,HR Manager,Sales,DataSys,2,5,131231.9
+212,Male,43,Bachelor,Software Engineer,Research,ConsultCo,34,3,155760.82
+213,Male,42,High School,Marketing Manager,Engineering,DataSys,4,3,92766.89
+214,Male,27,Master,Software Engineer,Operations,FinGroup,26,2,182756.78
+215,Male,27,Master,Data Scientist,IT,SalesForce,11,5,128820.95
+216,Male,25,Bachelor,Sales Representative,Marketing,Analytics Inc,19,5,130921.2
+217,Female,51,Master,Business Analyst,Research,Research Labs,19,5,201372.21
+218,Male,32,Bachelor,Business Analyst,IT,ConsultCo,8,1,104864.73
+219,Female,51,Master,Product Manager,Marketing,ConsultCo,38,3,212512.59
+220,Male,52,Bachelor,Marketing Manager,Research,FinGroup,3,5,123695.63
+221,Male,45,Master,Project Manager,Sales,DataSys,18,1,184688.13
+222,Male,30,High School,HR Manager,Engineering,Analytics Inc,37,2,187063.74
+223,Female,24,Bachelor,Project Manager,Engineering,FinGroup,26,5,184428.05
+224,Female,52,High School,Product Manager,Finance,SalesForce,12,5,145369.13
+225,Female,61,Bachelor,Data Scientist,Research,Analytics Inc,12,1,165741.67
+226,Female,58,PhD,HR Manager,Marketing,SalesForce,21,3,167222.34
+227,Male,57,Master,Sales Representative,Engineering,TechCorp,27,2,153458.49
+228,Female,45,Master,Project Manager,Operations,MarketPro,21,5,147054.03
+229,Male,52,Master,Sales Representative,Engineering,TechCorp,18,3,178992.84
+230,Male,27,PhD,Project Manager,HR,SalesForce,7,2,128662.69
+231,Female,23,Bachelor,Sales Representative,HR,ConsultCo,7,4,117843.12
+232,Female,41,Bachelor,Project Manager,Engineering,Analytics Inc,25,4,137310.48
+233,Female,49,Master,Sales Representative,Research,DataSys,25,2,173464.36
+234,Female,32,PhD,Product Manager,Finance,Research Labs,22,1,175043.59
+235,Female,25,Master,Financial Analyst,Engineering,DataSys,12,2,126043.0
+236,Female,36,Master,HR Manager,Sales,Analytics Inc,27,2,185790.91
+237,Female,27,Bachelor,Marketing Manager,IT,TechCorp,8,1,96466.42
+238,Female,51,PhD,Data Scientist,Marketing,Research Labs,19,1,195794.68
+239,Male,59,Bachelor,Research Scientist,Finance,Analytics Inc,18,3,176013.32
+240,Female,23,Master,Software Engineer,Sales,SalesForce,38,3,162712.16
+241,Female,36,Bachelor,Marketing Manager,Finance,ConsultCo,11,1,110046.65
+242,Male,32,Bachelor,Software Engineer,Sales,DataSys,14,4,147169.71
+243,Female,29,Bachelor,HR Manager,Marketing,SalesForce,30,4,191303.92
+244,Male,47,Bachelor,Marketing Manager,Marketing,Research Labs,13,2,138173.91
+245,Male,26,Master,Sales Representative,HR,Research Labs,10,5,127368.14
+246,Female,27,Bachelor,Sales Representative,Research,DataSys,25,2,168580.28
+247,Male,47,Bachelor,Research Scientist,Sales,SalesForce,26,2,180442.54
+248,Male,25,Bachelor,Software Engineer,IT,FinGroup,10,5,127300.45
+249,Male,40,Bachelor,Data Scientist,HR,SalesForce,37,1,178133.65
+250,Male,41,Bachelor,HR Manager,Sales,Research Labs,33,4,164878.38
+251,Female,54,Bachelor,Sales Representative,HR,SalesForce,18,2,168115.37
+252,Male,41,Master,Financial Analyst,Marketing,ConsultCo,5,5,137750.56
+253,Female,33,Master,Product Manager,Finance,Analytics Inc,37,3,230065.55
+254,Male,22,Master,Product Manager,Operations,TechCorp,27,2,154763.45
+255,Male,47,Bachelor,Project Manager,HR,ConsultCo,0,4,126282.99
+256,Male,35,Bachelor,Data Scientist,Sales,FinGroup,34,1,172425.24
+257,Male,59,PhD,Product Manager,Sales,MarketPro,39,2,264841.45
+258,Female,58,Master,Project Manager,Operations,Analytics Inc,7,2,170289.74
+259,Female,32,Bachelor,Software Engineer,Research,TechCorp,6,5,126478.31
+260,Male,57,Bachelor,Sales Representative,IT,MarketPro,10,3,165296.92
+261,Male,34,Bachelor,Sales Representative,Marketing,DataSys,38,3,191381.43
+262,Female,64,Bachelor,Financial Analyst,Sales,MarketPro,3,1,134587.82
+263,Male,24,Bachelor,Marketing Manager,Engineering,Analytics Inc,24,4,133292.8
+264,Male,54,Master,Product Manager,Finance,SalesForce,11,1,148821.75
+265,Male,27,Master,Software Engineer,HR,Analytics Inc,25,2,141037.41
+266,Female,31,Master,Business Analyst,Research,ConsultCo,37,2,215698.32
+267,Female,26,Master,Product Manager,IT,MarketPro,11,3,124243.64
+268,Female,44,PhD,Data Scientist,Operations,Research Labs,36,4,255075.61
+269,Male,31,Master,Marketing Manager,Finance,TechCorp,23,5,174274.2
+270,Male,23,High School,Product Manager,Marketing,TechCorp,15,4,129471.98
+271,Female,34,Bachelor,Software Engineer,Research,MarketPro,12,2,130198.55
+272,Female,61,Bachelor,Product Manager,IT,TechCorp,24,5,165239.94
+273,Female,23,Bachelor,Data Scientist,HR,Research Labs,3,4,103585.81
+274,Female,41,Master,Business Analyst,HR,Analytics Inc,10,4,126788.43
+275,Male,22,PhD,HR Manager,Operations,TechCorp,31,5,198295.33
+276,Female,58,Bachelor,Research Scientist,Engineering,MarketPro,6,2,137024.95
+277,Male,30,High School,Business Analyst,Operations,FinGroup,10,4,133343.28
+278,Female,38,Bachelor,Project Manager,Marketing,FinGroup,27,5,157209.31
+279,Male,30,High School,Product Manager,Research,DataSys,22,2,116020.74
+280,Female,32,Bachelor,Sales Representative,Research,ConsultCo,22,5,154967.8
+281,Female,36,Bachelor,Financial Analyst,Sales,TechCorp,27,5,204860.98
+282,Female,45,Bachelor,Sales Representative,Engineering,ConsultCo,25,4,189729.53
+283,Female,59,Bachelor,Business Analyst,Engineering,Analytics Inc,24,2,171259.79
+284,Male,56,Bachelor,Sales Representative,Research,MarketPro,28,4,193326.5
+285,Female,51,Bachelor,Software Engineer,Research,TechCorp,18,1,126720.15
+286,Male,52,PhD,Sales Representative,Finance,SalesForce,32,1,239959.9
+287,Male,26,Master,Marketing Manager,IT,Research Labs,35,2,187715.07
+288,Male,35,Bachelor,HR Manager,Finance,TechCorp,13,5,133467.6
+289,Male,32,Master,Product Manager,Finance,TechCorp,13,4,153079.86
+290,Female,30,Master,Sales Representative,Engineering,ConsultCo,34,4,158633.07
+291,Male,55,Bachelor,Data Scientist,Sales,ConsultCo,29,2,217099.24
+292,Male,33,Bachelor,HR Manager,HR,FinGroup,27,2,136576.5
+293,Male,56,Bachelor,HR Manager,Finance,Research Labs,16,1,162059.46
+294,Female,56,Bachelor,Sales Representative,Sales,MarketPro,2,3,121254.54
+295,Female,22,Master,HR Manager,Operations,TechCorp,15,2,143487.24
+296,Female,61,Bachelor,Financial Analyst,Marketing,FinGroup,29,3,215481.34
+297,Female,43,Master,Sales Representative,Finance,ConsultCo,28,2,191416.85
+298,Male,50,Master,Software Engineer,Operations,DataSys,14,5,180923.36
+299,Male,29,Bachelor,Business Analyst,HR,Research Labs,24,5,187432.0
+300,Female,32,Master,Marketing Manager,Marketing,FinGroup,37,1,150492.57
+301,Male,62,Bachelor,Research Scientist,Marketing,FinGroup,37,1,187405.55
+302,Male,58,High School,Project Manager,HR,Analytics Inc,22,3,150185.6
+303,Male,35,Bachelor,HR Manager,Finance,FinGroup,24,2,182866.45
+304,Female,51,PhD,Software Engineer,Engineering,Analytics Inc,6,4,155788.21
+305,Female,56,Master,Product Manager,HR,TechCorp,21,1,189096.8
+306,Male,42,Bachelor,Product Manager,HR,TechCorp,16,4,165379.07
+307,Female,58,Master,Project Manager,HR,ConsultCo,17,4,161039.51
+308,Female,26,High School,Marketing Manager,Marketing,DataSys,9,2,93142.3
+309,Female,40,Master,HR Manager,IT,SalesForce,9,3,130489.48
+310,Female,35,PhD,Financial Analyst,Sales,SalesForce,6,2,132129.77
+311,Female,47,PhD,Project Manager,Operations,SalesForce,37,1,184108.39
+312,Male,25,Bachelor,Marketing Manager,Engineering,ConsultCo,26,4,126834.11
+313,Female,46,Bachelor,HR Manager,Finance,Analytics Inc,32,2,207316.3
+314,Male,63,Master,Software Engineer,Finance,ConsultCo,0,2,169632.88
+315,Male,46,Bachelor,Business Analyst,Operations,Research Labs,33,2,170466.32
+316,Female,39,PhD,Financial Analyst,Sales,Research Labs,3,1,121602.36
+317,Male,61,High School,Research Scientist,HR,DataSys,16,3,126848.2
+318,Male,29,Bachelor,Product Manager,IT,Research Labs,3,2,112570.53
+319,Male,60,Bachelor,Data Scientist,Engineering,SalesForce,25,1,197780.79
+320,Female,61,Master,Software Engineer,Finance,SalesForce,3,4,134807.0
+321,Female,35,Bachelor,Product Manager,Operations,ConsultCo,0,5,103663.98
+322,Male,53,PhD,Sales Representative,Research,FinGroup,6,1,167404.99
+323,Female,59,Bachelor,Data Scientist,IT,Research Labs,29,5,211396.29
+324,Female,54,Master,Product Manager,Operations,ConsultCo,8,2,122691.63
+325,Female,44,Bachelor,Marketing Manager,IT,TechCorp,34,2,190921.42
+326,Female,36,Master,Financial Analyst,Finance,TechCorp,7,1,115445.89
+327,Male,54,Bachelor,Product Manager,HR,FinGroup,23,5,175285.66
+328,Male,46,Master,Research Scientist,Research,FinGroup,18,2,179478.6
+329,Female,38,Bachelor,Business Analyst,Sales,FinGroup,35,4,211382.33
+330,Female,54,Master,Marketing Manager,Engineering,ConsultCo,26,3,183387.25
+331,Male,23,PhD,Software Engineer,Sales,TechCorp,31,3,212195.01
+332,Male,35,Bachelor,Software Engineer,Sales,SalesForce,13,2,126098.65
+333,Female,61,Bachelor,Software Engineer,Operations,FinGroup,17,5,199572.19
+334,Male,61,Bachelor,Software Engineer,IT,DataSys,27,2,183806.92
+335,Female,60,Master,Business Analyst,Engineering,Analytics Inc,28,5,244551.73
+336,Female,27,Master,Product Manager,Engineering,ConsultCo,15,4,170976.36
+337,Male,27,Master,HR Manager,Finance,FinGroup,34,5,158643.68
+338,Male,24,Bachelor,Product Manager,Finance,Analytics Inc,30,2,180887.99
+339,Female,28,Bachelor,Sales Representative,Engineering,MarketPro,3,4,128844.39
+340,Female,29,Master,Financial Analyst,Research,FinGroup,36,1,196508.27
+341,Male,63,Bachelor,Data Scientist,Marketing,TechCorp,16,3,149661.97
+342,Female,36,High School,HR Manager,Finance,Research Labs,38,2,192992.2
+343,Male,50,Bachelor,HR Manager,Marketing,FinGroup,25,2,193809.03
+344,Female,54,Master,Product Manager,Operations,ConsultCo,38,2,192288.63
+345,Male,51,Bachelor,HR Manager,Research,Research Labs,3,4,161783.85
+346,Male,60,Bachelor,Project Manager,Engineering,MarketPro,29,1,150049.76
+347,Male,48,Master,Project Manager,Research,DataSys,29,5,172852.7
+348,Female,57,Master,Sales Representative,Finance,Research Labs,21,1,176615.65
+349,Female,50,High School,Data Scientist,Sales,Analytics Inc,10,4,144244.38
+350,Male,59,Bachelor,Research Scientist,Operations,SalesForce,1,2,138605.86
+351,Female,54,Bachelor,Business Analyst,Engineering,FinGroup,11,3,121824.94
+352,Male,58,Master,Product Manager,HR,MarketPro,29,2,232092.76
+353,Male,48,Master,Business Analyst,Operations,MarketPro,35,5,174198.91
+354,Female,54,Bachelor,Research Scientist,IT,Research Labs,17,3,139727.64
+355,Female,25,Bachelor,Product Manager,Marketing,DataSys,25,2,116812.84
+356,Male,43,Bachelor,Product Manager,Research,TechCorp,6,3,133476.64
+357,Female,23,PhD,Data Scientist,Engineering,FinGroup,0,1,126673.93
+358,Female,31,Bachelor,Business Analyst,Operations,MarketPro,25,4,171687.0
+359,Male,26,Bachelor,Project Manager,Research,DataSys,22,2,158068.82
+360,Male,31,Bachelor,Software Engineer,Engineering,SalesForce,25,5,133681.87
+361,Female,54,Bachelor,Business Analyst,Finance,MarketPro,5,1,131167.99
+362,Male,59,Bachelor,Financial Analyst,Operations,DataSys,5,2,136751.7
+363,Male,34,Master,Financial Analyst,Finance,ConsultCo,7,1,122949.22
+364,Female,52,Bachelor,Product Manager,Operations,TechCorp,23,5,151686.01
+365,Male,57,PhD,Software Engineer,Finance,TechCorp,21,2,202943.31
+366,Male,45,Bachelor,Marketing Manager,IT,MarketPro,18,5,166213.84
+367,Female,36,Master,Research Scientist,Research,Analytics Inc,36,3,213469.49
+368,Female,50,PhD,Sales Representative,HR,MarketPro,17,5,187887.97
+369,Male,29,Master,Software Engineer,Operations,Research Labs,30,3,149596.96
+370,Male,26,Master,Sales Representative,IT,FinGroup,36,2,188555.9
+371,Female,50,Bachelor,Business Analyst,Operations,DataSys,29,3,159018.68
+372,Female,25,Bachelor,Business Analyst,Finance,MarketPro,32,2,182684.29
+373,Female,33,Master,Sales Representative,Engineering,FinGroup,9,2,136927.29
+374,Female,23,High School,Research Scientist,Operations,Research Labs,36,4,142375.46
+375,Male,48,Master,Software Engineer,IT,ConsultCo,11,2,177740.28
+376,Female,52,Master,Marketing Manager,Finance,ConsultCo,29,3,196432.51
+377,Female,57,Master,Product Manager,Sales,FinGroup,26,4,165002.72
+378,Male,57,Bachelor,Data Scientist,Finance,MarketPro,38,4,223806.16
+379,Female,47,Bachelor,Business Analyst,Research,TechCorp,8,2,119870.18
+380,Male,64,Master,Financial Analyst,HR,DataSys,20,5,223174.0
+381,Female,48,High School,Research Scientist,Sales,DataSys,11,5,163433.68
+382,Female,26,Bachelor,Data Scientist,Research,ConsultCo,28,4,193035.79
+383,Female,41,Master,Marketing Manager,Research,ConsultCo,32,2,185138.35
+384,Male,32,Bachelor,HR Manager,Research,TechCorp,14,5,142387.5
+385,Male,31,Master,Product Manager,Engineering,Analytics Inc,1,2,124457.1
+386,Female,61,Bachelor,Business Analyst,Research,MarketPro,38,2,176568.57
+387,Male,59,Bachelor,Product Manager,Engineering,ConsultCo,17,4,176246.55
+388,Male,27,Master,Data Scientist,Research,ConsultCo,2,4,123238.38
+389,Male,29,Bachelor,Product Manager,Marketing,ConsultCo,6,1,88593.66
+390,Male,44,Master,HR Manager,IT,DataSys,17,5,167324.5
+391,Male,47,Master,Data Scientist,Sales,MarketPro,37,5,246523.81
+392,Male,64,High School,Business Analyst,Marketing,Research Labs,36,5,241059.37
+393,Female,33,Bachelor,Software Engineer,Research,MarketPro,32,3,144427.55
+394,Female,47,Bachelor,Financial Analyst,Sales,FinGroup,30,2,148023.04
+395,Male,34,Bachelor,Data Scientist,Sales,TechCorp,10,4,121280.48
+396,Female,61,High School,Project Manager,Operations,Analytics Inc,3,5,163286.71
+397,Female,39,High School,HR Manager,HR,ConsultCo,17,1,108999.81
+398,Female,46,Master,Data Scientist,Marketing,ConsultCo,3,5,159935.81
+399,Female,54,PhD,Data Scientist,HR,MarketPro,33,2,176497.91
+400,Male,61,Master,Project Manager,Sales,Analytics Inc,28,2,206703.26
+401,Female,64,Master,Business Analyst,Engineering,ConsultCo,23,4,188485.38
+402,Female,33,Bachelor,Data Scientist,Sales,Analytics Inc,21,3,167334.84
+403,Male,57,Master,Financial Analyst,HR,Research Labs,1,4,133127.95
+404,Male,25,Bachelor,Product Manager,Marketing,SalesForce,5,5,126681.69
+405,Female,26,PhD,Business Analyst,Research,TechCorp,24,1,142189.41
+406,Female,58,Master,Financial Analyst,Operations,Analytics Inc,20,4,204067.25
+407,Female,29,Master,Business Analyst,Operations,DataSys,15,3,165523.85
+408,Female,63,Bachelor,Financial Analyst,Operations,FinGroup,30,4,172696.31
+409,Female,49,Bachelor,HR Manager,Research,DataSys,13,2,166262.55
+410,Female,52,Bachelor,Financial Analyst,Operations,ConsultCo,38,5,220972.61
+411,Male,30,Bachelor,Sales Representative,Marketing,Research Labs,27,5,143792.67
+412,Female,50,Bachelor,Financial Analyst,Research,Research Labs,31,5,191290.3
+413,Female,35,High School,Software Engineer,Operations,DataSys,27,5,141752.44
+414,Male,61,Master,Software Engineer,Research,TechCorp,8,5,185783.93
+415,Male,62,Bachelor,Research Scientist,HR,DataSys,21,5,208570.43
+416,Male,43,Bachelor,Sales Representative,IT,MarketPro,31,1,143194.16
+417,Male,32,Bachelor,Sales Representative,IT,ConsultCo,4,3,115282.43
+418,Female,44,Master,Product Manager,Marketing,ConsultCo,22,5,206030.55
+419,Female,22,Master,Sales Representative,Finance,DataSys,4,3,135063.5
+420,Female,58,High School,Product Manager,Engineering,FinGroup,31,5,196054.39
+421,Female,42,Bachelor,Research Scientist,Operations,FinGroup,9,4,165215.64
+422,Female,47,High School,Research Scientist,Engineering,ConsultCo,38,5,200826.57
+423,Female,57,PhD,HR Manager,Research,SalesForce,14,2,167593.33
+424,Male,44,Bachelor,Software Engineer,Engineering,FinGroup,6,1,137853.03
+425,Female,22,High School,Financial Analyst,Marketing,DataSys,28,4,147584.58
+426,Male,61,Bachelor,Financial Analyst,Marketing,FinGroup,2,4,143370.35
+427,Male,36,PhD,Project Manager,Sales,ConsultCo,18,2,161372.25
+428,Female,42,Bachelor,Project Manager,IT,TechCorp,9,5,165113.53
+429,Male,30,PhD,Marketing Manager,Operations,Analytics Inc,27,1,191439.25
+430,Female,30,PhD,Business Analyst,Sales,FinGroup,28,4,178821.89
+431,Male,31,PhD,HR Manager,Engineering,MarketPro,14,1,134398.07
+432,Female,47,Master,Marketing Manager,Finance,TechCorp,34,4,204338.1
+433,Male,62,Bachelor,Marketing Manager,Sales,SalesForce,5,5,161570.11
+434,Female,56,Bachelor,Data Scientist,Sales,MarketPro,11,4,141462.91
+435,Female,46,Bachelor,Data Scientist,Marketing,DataSys,37,4,223516.41
+436,Female,47,Bachelor,Marketing Manager,Finance,Analytics Inc,12,3,145210.59
+437,Female,32,Master,Sales Representative,Research,DataSys,28,5,170852.13
+438,Female,59,Bachelor,Business Analyst,Engineering,Analytics Inc,18,2,139050.19
+439,Male,23,High School,HR Manager,Sales,Analytics Inc,2,2,77911.81
+440,Male,28,Master,Marketing Manager,Finance,DataSys,7,5,161620.61
+441,Male,39,PhD,Financial Analyst,IT,MarketPro,7,2,131851.7
+442,Female,48,Bachelor,Business Analyst,Operations,MarketPro,19,5,148349.98
+443,Male,55,PhD,Data Scientist,Finance,Analytics Inc,3,2,148624.64
+444,Female,48,High School,Financial Analyst,IT,MarketPro,20,3,141193.77
+445,Female,38,Bachelor,Data Scientist,Engineering,Analytics Inc,2,2,91175.13
+446,Male,64,Master,Data Scientist,Finance,ConsultCo,7,4,156115.36
+447,Male,45,Master,Business Analyst,IT,Analytics Inc,22,5,187246.39
+448,Female,46,Bachelor,Data Scientist,Finance,ConsultCo,15,1,143916.58
+449,Male,28,Master,Research Scientist,Finance,TechCorp,12,1,119713.19
+450,Female,27,Bachelor,Software Engineer,Operations,Research Labs,2,5,113554.85
+451,Female,45,Bachelor,Research Scientist,IT,TechCorp,8,3,161324.17
+452,Female,54,Bachelor,Software Engineer,IT,DataSys,13,2,142640.91
+453,Female,50,Bachelor,Project Manager,Sales,Research Labs,12,3,134590.32
+454,Female,64,Bachelor,Project Manager,Engineering,FinGroup,6,1,126531.54
+455,Male,43,Bachelor,Data Scientist,Operations,DataSys,14,5,153364.51
+456,Male,47,High School,HR Manager,Finance,SalesForce,6,5,147910.28
+457,Female,49,Master,HR Manager,Finance,TechCorp,37,3,183538.22
+458,Female,42,High School,Software Engineer,Sales,MarketPro,33,3,187483.29
+459,Male,28,Bachelor,Financial Analyst,Engineering,TechCorp,21,2,113184.39
+460,Male,38,Bachelor,Business Analyst,Marketing,MarketPro,23,4,158682.0
+461,Female,41,Master,Data Scientist,Operations,Research Labs,36,4,225400.24
+462,Male,62,Bachelor,Business Analyst,Sales,SalesForce,0,2,123485.1
+463,Female,41,Bachelor,Research Scientist,Engineering,Research Labs,9,4,142543.78
+464,Male,43,Master,HR Manager,Operations,SalesForce,15,1,130534.77
+465,Female,49,Bachelor,Sales Representative,Finance,TechCorp,7,4,156842.14
+466,Male,61,Master,Research Scientist,Engineering,MarketPro,24,2,155152.3
+467,Female,28,Master,Research Scientist,Engineering,Research Labs,11,4,159742.39
+468,Male,22,Bachelor,Software Engineer,Research,SalesForce,24,5,136288.18
+469,Male,53,Bachelor,Product Manager,Engineering,Analytics Inc,16,3,183961.47
+470,Female,34,Master,Research Scientist,Marketing,DataSys,25,1,149620.86
+471,Male,51,Bachelor,Data Scientist,Engineering,DataSys,13,5,176429.9
+472,Female,44,Bachelor,Marketing Manager,Marketing,Research Labs,35,5,184610.33
+473,Male,40,High School,Marketing Manager,Finance,MarketPro,22,2,167380.51
+474,Female,53,Bachelor,Data Scientist,Marketing,Analytics Inc,5,3,117390.37
+475,Male,51,Master,Product Manager,Operations,Research Labs,4,3,125482.74
+476,Female,50,High School,Product Manager,Finance,TechCorp,24,1,152573.44
+477,Male,50,Bachelor,Software Engineer,Finance,SalesForce,17,2,128247.41
+478,Female,51,Bachelor,HR Manager,Marketing,ConsultCo,12,1,122974.89
+479,Male,37,Bachelor,Business Analyst,IT,TechCorp,13,4,168383.44
+480,Female,61,Bachelor,Product Manager,Sales,DataSys,27,5,238119.17
+481,Female,40,Bachelor,Sales Representative,HR,SalesForce,17,1,132120.02
+482,Female,39,Master,Software Engineer,IT,Research Labs,27,5,219831.11
+483,Male,22,Bachelor,Project Manager,Engineering,TechCorp,26,2,146581.9
+484,Female,35,Master,Financial Analyst,Research,FinGroup,31,4,169776.74
+485,Male,23,High School,Project Manager,HR,ConsultCo,8,2,107014.99
+486,Female,49,PhD,Software Engineer,Engineering,MarketPro,39,4,241428.28
+487,Male,51,Master,Research Scientist,IT,Analytics Inc,31,4,242716.98
+488,Female,59,Bachelor,Business Analyst,IT,Analytics Inc,19,5,164895.44
+489,Male,25,Master,Financial Analyst,Engineering,MarketPro,27,2,169942.98
+490,Male,22,Master,Project Manager,Finance,FinGroup,32,2,136254.38
+491,Female,29,Bachelor,Financial Analyst,Engineering,DataSys,3,1,84545.84
+492,Male,50,Bachelor,Sales Representative,Research,SalesForce,33,2,149091.53
+493,Male,60,PhD,Sales Representative,IT,MarketPro,2,1,178767.86
+494,Female,24,Bachelor,Sales Representative,Engineering,FinGroup,25,3,167015.51
+495,Male,53,Bachelor,Software Engineer,Marketing,Research Labs,7,3,158285.87
+496,Male,31,Bachelor,Business Analyst,HR,ConsultCo,5,3,116451.29
+497,Male,31,Bachelor,Software Engineer,Marketing,Analytics Inc,15,2,120523.52
+498,Female,40,PhD,Marketing Manager,Research,ConsultCo,23,2,151449.01
+499,Male,55,Master,Research Scientist,Engineering,FinGroup,38,1,188257.2
+500,Female,54,Master,Research Scientist,Operations,ConsultCo,29,4,191978.47
+501,Male,44,Bachelor,Sales Representative,Research,DataSys,12,1,146635.7
+502,Male,49,Bachelor,Marketing Manager,Finance,DataSys,4,3,134094.14
+503,Male,53,Bachelor,Product Manager,Marketing,TechCorp,24,1,137944.91
+504,Female,28,Bachelor,Product Manager,Marketing,MarketPro,19,4,117852.89
+505,Male,50,Bachelor,Sales Representative,Sales,TechCorp,17,2,129503.66
+506,Male,29,Master,Project Manager,Engineering,ConsultCo,17,1,133059.53
+507,Female,22,Bachelor,Software Engineer,Finance,Analytics Inc,1,3,116154.44
+508,Male,24,Master,Sales Representative,Operations,FinGroup,9,3,133980.05
+509,Female,45,Bachelor,HR Manager,Marketing,SalesForce,11,2,153540.06
+510,Female,44,Bachelor,Financial Analyst,Marketing,ConsultCo,12,1,131211.13
+511,Male,29,Bachelor,Research Scientist,Finance,SalesForce,10,4,121861.97
+512,Female,58,High School,Product Manager,Research,DataSys,18,2,129877.46
+513,Male,24,PhD,Data Scientist,Research,SalesForce,34,1,203616.06
+514,Female,54,High School,Product Manager,Engineering,SalesForce,38,5,228219.12
+515,Female,49,Bachelor,Research Scientist,IT,Analytics Inc,25,3,150901.02
+516,Male,29,Bachelor,Financial Analyst,Sales,SalesForce,13,4,135662.07
+517,Female,55,Master,Research Scientist,Marketing,ConsultCo,23,4,190035.44
+518,Female,56,Bachelor,Data Scientist,IT,FinGroup,0,4,142804.98
+519,Female,53,PhD,Sales Representative,IT,SalesForce,21,3,223910.2
+520,Female,45,Bachelor,Marketing Manager,Sales,Research Labs,22,1,158913.92
+521,Female,35,Bachelor,Data Scientist,IT,SalesForce,18,2,143268.25
+522,Male,53,Bachelor,Research Scientist,IT,SalesForce,17,1,124659.63
+523,Female,64,Bachelor,Research Scientist,Research,TechCorp,11,2,128725.43
+524,Male,37,Master,HR Manager,Research,FinGroup,27,4,158363.91
+525,Female,25,Bachelor,HR Manager,HR,ConsultCo,27,1,117070.32
+526,Male,58,Bachelor,Business Analyst,Operations,DataSys,32,4,221662.91
+527,Male,42,Bachelor,HR Manager,Engineering,TechCorp,18,5,177561.14
+528,Female,35,Bachelor,Software Engineer,IT,ConsultCo,27,4,144397.4
+529,Female,52,Master,Marketing Manager,HR,MarketPro,36,4,242768.35
+530,Female,39,PhD,Financial Analyst,Operations,FinGroup,25,2,154282.68
+531,Male,28,High School,Data Scientist,HR,Research Labs,34,5,157400.41
+532,Female,31,Master,Research Scientist,HR,FinGroup,33,4,168223.47
+533,Male,28,Bachelor,Business Analyst,Engineering,MarketPro,34,4,167010.42
+534,Male,54,Master,Business Analyst,Engineering,MarketPro,39,5,204723.47
+535,Male,44,Bachelor,Financial Analyst,Finance,MarketPro,15,5,158297.28
+536,Female,42,Bachelor,Marketing Manager,Sales,Analytics Inc,37,1,174296.33
+537,Female,40,PhD,Data Scientist,Sales,DataSys,12,2,183972.68
+538,Male,40,Bachelor,Product Manager,Finance,SalesForce,22,5,138980.62
+539,Male,57,High School,HR Manager,Finance,FinGroup,21,5,149095.82
+540,Female,50,Bachelor,Sales Representative,Research,ConsultCo,15,3,127275.21
+541,Male,39,Master,Business Analyst,Operations,Analytics Inc,27,5,197463.26
+542,Female,23,Master,HR Manager,HR,ConsultCo,34,2,140528.43
+543,Male,22,PhD,HR Manager,IT,SalesForce,7,4,154302.32
+544,Female,26,Master,Software Engineer,Finance,SalesForce,21,4,158754.52
+545,Male,41,Master,Marketing Manager,Marketing,Research Labs,20,4,172847.32
+546,Female,32,Bachelor,Sales Representative,Sales,MarketPro,25,4,165991.32
+547,Male,63,Master,Product Manager,Finance,DataSys,39,3,196241.56
+548,Female,23,Bachelor,Research Scientist,Marketing,Research Labs,20,5,130103.27
+549,Female,24,Master,Software Engineer,Marketing,TechCorp,24,4,150259.36
+550,Male,44,Master,HR Manager,Marketing,Analytics Inc,0,1,123450.43
+551,Male,33,Master,HR Manager,Research,Analytics Inc,5,4,117578.27
+552,Female,41,Bachelor,Project Manager,Research,DataSys,22,5,143910.56
+553,Male,26,Bachelor,Sales Representative,IT,SalesForce,22,4,178207.01
+554,Female,58,Master,Sales Representative,IT,ConsultCo,22,3,151244.24
+555,Male,59,Bachelor,Project Manager,Marketing,Analytics Inc,31,2,214126.08
+556,Female,51,Bachelor,Sales Representative,Operations,DataSys,29,2,199623.32
+557,Female,30,Bachelor,HR Manager,Research,Analytics Inc,12,5,127725.1
+558,Female,55,High School,Business Analyst,HR,Analytics Inc,17,2,127283.35
+559,Female,56,Master,Data Scientist,Marketing,MarketPro,22,2,154485.26
+560,Female,43,Bachelor,HR Manager,HR,TechCorp,14,1,146740.28
+561,Female,45,Bachelor,Software Engineer,HR,MarketPro,32,5,205081.79
+562,Male,38,Bachelor,Marketing Manager,Marketing,TechCorp,20,5,181435.02
+563,Male,31,Master,Project Manager,Sales,Analytics Inc,38,2,219723.59
+564,Male,51,Master,Product Manager,Operations,Research Labs,22,2,188434.92
+565,Female,44,Bachelor,Research Scientist,Marketing,ConsultCo,26,2,143148.54
+566,Female,53,Bachelor,Product Manager,IT,SalesForce,17,3,145375.08
+567,Female,38,Bachelor,HR Manager,Marketing,Analytics Inc,23,4,186447.91
+568,Female,38,Master,Software Engineer,Research,TechCorp,39,3,177628.21
+569,Male,35,Master,HR Manager,Marketing,TechCorp,6,5,117719.27
+570,Male,30,Bachelor,Marketing Manager,Sales,TechCorp,19,1,143814.5
+571,Female,61,Bachelor,Business Analyst,Research,Analytics Inc,26,4,185475.03
+572,Male,23,Bachelor,Research Scientist,IT,DataSys,5,1,114465.57
+573,Male,46,High School,Marketing Manager,Engineering,Research Labs,26,5,183397.65
+574,Female,60,Bachelor,Project Manager,Engineering,DataSys,8,5,134622.98
+575,Male,30,Master,Project Manager,HR,SalesForce,30,1,194558.53
+576,Female,43,Master,HR Manager,Operations,Analytics Inc,20,1,142740.82
+577,Male,64,Bachelor,Software Engineer,HR,TechCorp,25,1,167344.41
+578,Female,25,Bachelor,Marketing Manager,Sales,Research Labs,39,5,180649.98
+579,Female,47,Bachelor,Financial Analyst,Finance,Research Labs,12,2,115689.05
+580,Female,50,Master,Software Engineer,IT,FinGroup,22,1,168764.44
+581,Female,55,Master,Business Analyst,Operations,SalesForce,19,4,155426.91
+582,Male,44,Master,Project Manager,IT,ConsultCo,36,5,202641.9
+583,Female,58,Master,HR Manager,Engineering,ConsultCo,27,3,185235.93
+584,Female,32,Bachelor,Sales Representative,HR,Research Labs,16,3,154169.91
+585,Female,27,High School,Project Manager,IT,Analytics Inc,27,4,169311.5
+586,Male,39,Master,Research Scientist,Engineering,TechCorp,1,2,104225.18
+587,Female,42,Bachelor,Data Scientist,Sales,TechCorp,24,1,146726.17
+588,Male,63,High School,Sales Representative,Sales,Research Labs,5,5,140502.51
+589,Female,57,Master,HR Manager,Finance,DataSys,10,1,130805.75
+590,Male,62,Master,Financial Analyst,IT,SalesForce,37,5,258577.1
+591,Male,59,Master,Sales Representative,Finance,TechCorp,5,3,166765.27
+592,Female,55,PhD,Research Scientist,Research,Research Labs,10,1,140184.43
+593,Male,38,Master,Software Engineer,Operations,TechCorp,13,4,145790.07
+594,Female,58,Bachelor,Financial Analyst,IT,ConsultCo,1,2,109501.86
+595,Female,46,Bachelor,Project Manager,Sales,Research Labs,39,4,214461.66
+596,Female,59,High School,Financial Analyst,HR,SalesForce,2,2,104371.5
+597,Male,33,Bachelor,Marketing Manager,Engineering,Research Labs,34,1,198266.03
+598,Male,44,Bachelor,Research Scientist,Marketing,FinGroup,32,1,192423.2
+599,Female,63,Bachelor,Sales Representative,Finance,Research Labs,23,2,171141.08
+600,Female,43,Bachelor,Marketing Manager,Marketing,Research Labs,18,3,158839.54
+601,Male,42,Master,Financial Analyst,IT,Analytics Inc,17,5,199135.78
+602,Female,48,High School,Marketing Manager,HR,ConsultCo,23,4,167548.91
+603,Female,52,Bachelor,Product Manager,Finance,SalesForce,34,4,173959.88
+604,Female,27,Bachelor,Research Scientist,Marketing,Analytics Inc,0,4,101808.5
+605,Male,48,Bachelor,Business Analyst,Operations,Research Labs,35,1,208118.2
+606,Male,61,PhD,Software Engineer,HR,SalesForce,24,4,221056.21
+607,Male,55,Master,Financial Analyst,Engineering,FinGroup,33,5,229022.59
+608,Female,33,Bachelor,Research Scientist,Operations,SalesForce,24,5,190356.95
+609,Female,28,PhD,Business Analyst,HR,TechCorp,15,2,171323.21
+610,Female,31,PhD,Business Analyst,Research,Analytics Inc,33,1,212560.9
+611,Male,38,PhD,HR Manager,Finance,SalesForce,28,5,166750.0
+612,Female,47,High School,Marketing Manager,Sales,ConsultCo,18,3,150612.26
+613,Female,42,Bachelor,Business Analyst,Engineering,FinGroup,22,1,165526.78
+614,Female,49,Master,Product Manager,IT,MarketPro,18,1,176443.32
+615,Female,23,Bachelor,Research Scientist,Operations,Research Labs,24,5,162659.09
+616,Male,64,PhD,Data Scientist,Operations,SalesForce,15,3,163809.12
+617,Male,22,Master,Data Scientist,Marketing,Research Labs,8,2,132038.25
+618,Female,57,Master,Financial Analyst,Finance,DataSys,0,5,165382.77
+619,Male,47,Master,Project Manager,IT,TechCorp,18,3,140188.32
+620,Male,50,Bachelor,Marketing Manager,Sales,Analytics Inc,32,1,176408.78
+621,Female,42,Master,Project Manager,HR,TechCorp,33,3,167831.06
+622,Female,32,High School,Business Analyst,Sales,DataSys,15,1,109393.93
+623,Male,61,High School,Research Scientist,Finance,DataSys,39,5,172747.74
+624,Female,32,Bachelor,Financial Analyst,Finance,Analytics Inc,17,5,144979.92
+625,Male,57,Bachelor,Sales Representative,Research,SalesForce,33,4,207050.01
+626,Female,60,Bachelor,Business Analyst,Research,DataSys,24,4,196992.61
+627,Male,61,Master,Marketing Manager,Sales,MarketPro,5,4,171528.78
+628,Female,56,PhD,Data Scientist,HR,Research Labs,20,5,228037.82
+629,Male,55,Bachelor,HR Manager,Sales,Research Labs,5,2,119635.0
+630,Male,45,Master,Research Scientist,Finance,FinGroup,31,5,171334.93
+631,Male,43,PhD,Software Engineer,Finance,ConsultCo,38,3,244091.58
+632,Female,26,Master,Project Manager,Marketing,DataSys,30,5,156138.77
+633,Male,54,Master,Financial Analyst,Research,DataSys,9,5,198713.97
+634,Male,57,Master,Project Manager,IT,MarketPro,29,1,216032.91
+635,Female,41,Master,Research Scientist,IT,TechCorp,17,1,150052.6
+636,Female,40,Bachelor,Project Manager,IT,TechCorp,23,1,180077.85
+637,Male,56,Master,Research Scientist,Marketing,Research Labs,8,5,140104.77
+638,Male,64,Master,Project Manager,Engineering,Research Labs,30,2,187930.17
+639,Female,38,PhD,Product Manager,IT,SalesForce,14,3,169901.65
+640,Female,64,Master,Sales Representative,Finance,Analytics Inc,3,3,145700.43
+641,Female,55,Master,Business Analyst,Marketing,ConsultCo,39,2,249497.34
+642,Female,30,Bachelor,Business Analyst,Sales,MarketPro,8,2,95845.05
+643,Female,47,Bachelor,Marketing Manager,Research,Analytics Inc,8,3,140727.53
+644,Male,23,Bachelor,Software Engineer,Research,Analytics Inc,25,4,158561.02
+645,Female,30,Bachelor,Software Engineer,HR,FinGroup,3,1,107170.22
+646,Male,30,Master,Marketing Manager,Sales,Analytics Inc,16,1,123610.51
+647,Male,61,High School,HR Manager,HR,FinGroup,15,3,147548.95
+648,Male,38,Bachelor,Business Analyst,Marketing,Analytics Inc,14,2,154696.22
+649,Female,22,Bachelor,HR Manager,Operations,MarketPro,34,4,149256.11
+650,Male,46,PhD,Research Scientist,IT,FinGroup,4,3,168481.32
+651,Male,64,Bachelor,Research Scientist,Engineering,TechCorp,4,1,140433.52
+652,Female,61,Master,Data Scientist,Sales,FinGroup,19,5,214345.75
+653,Male,63,Master,Project Manager,Sales,FinGroup,14,2,185610.74
+654,Male,46,Master,Software Engineer,Sales,MarketPro,17,5,154525.8
+655,Female,60,Bachelor,Data Scientist,HR,MarketPro,1,3,140770.94
+656,Male,56,Bachelor,Sales Representative,Marketing,FinGroup,28,1,203034.8
+657,Male,24,Master,Marketing Manager,Sales,ConsultCo,12,4,134252.82
+658,Male,58,Master,Marketing Manager,Operations,DataSys,3,5,188675.17
+659,Female,51,Bachelor,Research Scientist,Sales,ConsultCo,9,4,146152.02
+660,Female,59,Master,Business Analyst,Research,MarketPro,30,1,166280.17
+661,Female,55,Bachelor,HR Manager,IT,ConsultCo,7,5,147189.18
+662,Male,33,Master,Software Engineer,Engineering,ConsultCo,2,4,149946.48
+663,Male,40,Bachelor,Data Scientist,IT,SalesForce,8,4,126192.81
+664,Female,58,High School,HR Manager,Research,SalesForce,29,5,219122.7
+665,Male,38,Bachelor,Data Scientist,Research,TechCorp,10,1,141757.53
+666,Male,31,Bachelor,Project Manager,Engineering,Analytics Inc,34,4,168273.36
+667,Female,33,Bachelor,Sales Representative,Operations,FinGroup,36,3,149994.55
+668,Female,37,Bachelor,Sales Representative,Marketing,DataSys,12,5,159114.18
+669,Male,45,PhD,HR Manager,Research,TechCorp,35,2,189544.01
+670,Male,40,High School,HR Manager,Marketing,FinGroup,12,2,138033.01
+671,Male,29,Bachelor,HR Manager,Research,ConsultCo,11,1,113339.18
+672,Female,52,Bachelor,Data Scientist,Finance,MarketPro,36,3,197827.23
+673,Female,42,Master,Project Manager,Engineering,SalesForce,9,4,166674.56
+674,Female,38,PhD,Product Manager,Research,Research Labs,8,2,137224.13
+675,Female,44,Master,HR Manager,Finance,DataSys,6,1,128019.87
+676,Male,58,Bachelor,Business Analyst,IT,ConsultCo,1,3,128314.29
+677,Female,37,Bachelor,Software Engineer,HR,Research Labs,22,3,147722.05
+678,Female,27,Master,Software Engineer,Finance,SalesForce,38,1,179847.4
+679,Female,29,Bachelor,Data Scientist,Sales,ConsultCo,39,1,193245.4
+680,Female,46,Master,HR Manager,Research,Analytics Inc,38,4,200277.95
+681,Female,39,Bachelor,Research Scientist,Finance,Analytics Inc,20,1,145397.07
+682,Male,46,Master,Marketing Manager,Marketing,Research Labs,22,4,192292.37
+683,Male,33,Bachelor,Product Manager,HR,MarketPro,28,4,153414.11
+684,Female,36,Master,Business Analyst,Operations,ConsultCo,13,5,143028.43
+685,Male,47,Bachelor,Project Manager,Research,FinGroup,25,3,201818.82
+686,Female,62,Master,Research Scientist,Sales,ConsultCo,4,3,168859.14
+687,Female,47,Bachelor,Sales Representative,Operations,MarketPro,30,3,187619.19
+688,Male,53,Master,Research Scientist,Finance,ConsultCo,24,5,207581.25
+689,Male,31,Master,Data Scientist,Operations,Research Labs,30,4,146921.28
+690,Female,37,Master,Product Manager,Operations,MarketPro,19,4,172794.8
+691,Female,28,Master,Financial Analyst,HR,SalesForce,16,1,135513.48
+692,Female,38,Master,Financial Analyst,IT,DataSys,1,5,137470.48
+693,Male,44,PhD,HR Manager,Operations,MarketPro,24,1,167047.21
+694,Female,47,Bachelor,HR Manager,Operations,ConsultCo,12,5,129883.97
+695,Female,42,PhD,Data Scientist,Research,SalesForce,38,1,178099.15
+696,Female,43,Bachelor,Project Manager,IT,DataSys,27,2,197109.75
+697,Male,28,Bachelor,HR Manager,HR,Analytics Inc,5,3,108873.22
+698,Female,35,Bachelor,Marketing Manager,Sales,FinGroup,2,3,112480.75
+699,Female,36,Bachelor,Product Manager,Finance,Research Labs,34,4,151079.44
+700,Male,28,Master,Data Scientist,HR,ConsultCo,17,2,115733.76
+701,Female,30,Master,Software Engineer,HR,ConsultCo,10,3,146727.8
+702,Female,29,Master,Sales Representative,Engineering,Analytics Inc,19,4,159392.34
+703,Male,44,Master,Data Scientist,HR,FinGroup,4,2,132459.68
+704,Female,50,Bachelor,Data Scientist,IT,Analytics Inc,18,3,144457.22
+705,Male,39,Bachelor,Financial Analyst,Engineering,TechCorp,21,1,160293.44
+706,Male,52,Bachelor,Business Analyst,Finance,Analytics Inc,18,5,150041.97
+707,Female,51,Bachelor,Project Manager,Operations,SalesForce,15,2,132272.06
+708,Female,60,Bachelor,Business Analyst,Research,DataSys,23,4,183076.99
+709,Female,56,Bachelor,Marketing Manager,Research,ConsultCo,3,2,120715.58
+710,Female,39,Master,Software Engineer,Finance,Analytics Inc,14,4,141140.68
+711,Male,63,Master,Financial Analyst,Finance,ConsultCo,24,2,202096.16
+712,Female,60,High School,Software Engineer,IT,MarketPro,34,4,209956.96
+713,Male,38,High School,Marketing Manager,Marketing,FinGroup,13,3,145745.08
+714,Female,35,Master,Business Analyst,Operations,Analytics Inc,18,1,141194.18
+715,Female,52,Bachelor,Data Scientist,Finance,DataSys,37,3,166676.04
+716,Female,45,Master,HR Manager,HR,SalesForce,35,1,172798.65
+717,Male,56,Master,HR Manager,IT,TechCorp,6,3,182376.33
+718,Female,55,Bachelor,Research Scientist,Research,ConsultCo,29,3,195238.64
+719,Female,24,Bachelor,Sales Representative,Sales,FinGroup,18,2,140906.33
+720,Female,58,PhD,Project Manager,IT,Research Labs,24,5,169421.0
+721,Female,64,Bachelor,Marketing Manager,Research,DataSys,15,4,175267.12
+722,Male,61,Master,Sales Representative,Engineering,Research Labs,39,4,186637.63
+723,Female,47,Master,Project Manager,IT,DataSys,7,4,155181.5
+724,Male,44,Bachelor,Sales Representative,Research,DataSys,17,1,167068.09
+725,Male,60,Bachelor,Business Analyst,Marketing,SalesForce,27,4,230349.32
+726,Male,36,Bachelor,Project Manager,IT,SalesForce,15,4,148368.28
+727,Male,25,Bachelor,Business Analyst,IT,SalesForce,18,2,128809.93
+728,Male,50,Bachelor,Data Scientist,Operations,Analytics Inc,16,3,184947.07
+729,Male,43,PhD,Financial Analyst,Finance,MarketPro,12,4,178597.14
+730,Female,46,Bachelor,Business Analyst,Operations,DataSys,6,5,118112.24
+731,Male,34,Master,HR Manager,IT,FinGroup,26,4,173587.08
+732,Male,39,Bachelor,Sales Representative,Finance,Research Labs,9,1,109323.96
+733,Male,54,High School,Research Scientist,Research,SalesForce,33,1,172886.3
+734,Female,37,Bachelor,Product Manager,Sales,Analytics Inc,35,1,168936.03
+735,Female,63,Bachelor,Project Manager,Sales,SalesForce,24,4,197275.86
+736,Male,23,PhD,Marketing Manager,IT,Research Labs,5,2,115953.11
+737,Female,56,PhD,Research Scientist,Marketing,Research Labs,23,5,179201.59
+738,Male,63,Bachelor,HR Manager,Engineering,ConsultCo,17,4,177263.34
+739,Male,55,PhD,Business Analyst,Research,DataSys,22,2,213963.34
+740,Female,51,Bachelor,Financial Analyst,Finance,SalesForce,5,2,139594.24
+741,Male,34,Bachelor,Data Scientist,IT,Research Labs,28,4,159009.01
+742,Female,34,Bachelor,Product Manager,Research,MarketPro,24,4,190221.89
+743,Female,39,Bachelor,Software Engineer,IT,MarketPro,16,2,164248.51
+744,Male,53,Master,Research Scientist,Marketing,SalesForce,23,2,158189.35
+745,Male,53,Bachelor,Financial Analyst,HR,Analytics Inc,10,2,116654.69
+746,Female,56,Bachelor,Software Engineer,HR,Research Labs,25,4,203953.37
+747,Male,60,Master,Product Manager,Marketing,ConsultCo,33,2,232995.09
+748,Male,50,Master,Marketing Manager,Finance,DataSys,27,1,212499.1
+749,Male,50,Bachelor,Marketing Manager,Operations,DataSys,2,4,154895.23
+750,Female,37,Master,Sales Representative,Marketing,Analytics Inc,10,1,137308.24
+751,Female,31,Bachelor,Product Manager,IT,ConsultCo,37,3,182163.77
+752,Male,51,Master,Product Manager,Finance,DataSys,13,4,135459.78
+753,Female,46,Master,Software Engineer,Sales,ConsultCo,25,3,162657.93
+754,Female,60,High School,Financial Analyst,Marketing,TechCorp,20,2,157415.34
+755,Female,41,Bachelor,Project Manager,Finance,SalesForce,38,2,196612.09
+756,Female,26,Bachelor,Software Engineer,Marketing,DataSys,29,5,172870.22
+757,Female,22,Bachelor,Data Scientist,Marketing,MarketPro,7,2,116287.77
+758,Male,51,Bachelor,Marketing Manager,Operations,Research Labs,19,3,149552.71
+759,Male,24,Bachelor,Marketing Manager,Operations,ConsultCo,31,2,160053.04
+760,Male,35,High School,Sales Representative,IT,ConsultCo,21,4,122782.76
+761,Female,51,Bachelor,Data Scientist,Finance,FinGroup,6,2,128407.01
+762,Female,25,Bachelor,Marketing Manager,Finance,Analytics Inc,8,5,138608.11
+763,Male,39,Master,Software Engineer,Engineering,FinGroup,0,2,128205.88
+764,Female,58,Bachelor,Data Scientist,Marketing,DataSys,28,3,226092.59
+765,Male,46,Master,Software Engineer,HR,FinGroup,7,3,132117.69
+766,Male,22,Bachelor,Project Manager,Marketing,FinGroup,3,2,97929.02
+767,Male,36,Bachelor,Project Manager,Marketing,TechCorp,34,3,166794.38
+768,Female,30,Bachelor,Marketing Manager,Finance,ConsultCo,2,3,106410.3
+769,Female,36,Bachelor,Marketing Manager,Marketing,MarketPro,39,5,227413.23
+770,Male,45,High School,Financial Analyst,Research,Analytics Inc,6,4,136357.82
+771,Male,25,Bachelor,Project Manager,Marketing,MarketPro,26,5,186782.19
+772,Male,33,Master,Research Scientist,Research,TechCorp,0,1,95191.68
+773,Male,58,Bachelor,Research Scientist,Operations,TechCorp,26,5,224122.17
+774,Female,58,Bachelor,Sales Representative,HR,FinGroup,15,2,130176.98
+775,Female,64,PhD,Project Manager,IT,SalesForce,37,4,274994.65
+776,Male,27,Bachelor,Software Engineer,Finance,ConsultCo,6,2,101547.62
+777,Male,60,Master,Software Engineer,Marketing,Research Labs,22,1,165724.47
+778,Female,45,High School,HR Manager,Research,ConsultCo,10,4,135652.78
+779,Female,32,Master,Data Scientist,Research,Research Labs,32,3,212905.97
+780,Male,34,High School,Business Analyst,Operations,FinGroup,35,5,146621.15
+781,Male,55,Bachelor,Research Scientist,Research,Research Labs,36,2,185355.8
+782,Male,46,Bachelor,Marketing Manager,IT,TechCorp,16,1,163395.92
+783,Female,28,Bachelor,Sales Representative,Sales,MarketPro,34,3,163890.13
+784,Female,25,Master,Business Analyst,Engineering,Research Labs,4,5,112596.83
+785,Female,29,High School,Product Manager,IT,ConsultCo,31,3,151307.16
+786,Male,41,Bachelor,Sales Representative,HR,Analytics Inc,2,5,124048.73
+787,Male,50,Master,Product Manager,IT,FinGroup,34,4,242562.63
+788,Female,31,Bachelor,Project Manager,Operations,SalesForce,13,3,145830.14
+789,Female,64,Master,Product Manager,Operations,FinGroup,30,3,209427.66
+790,Male,55,Bachelor,Product Manager,IT,DataSys,30,3,227116.16
+791,Female,47,High School,Financial Analyst,Marketing,FinGroup,16,4,146930.54
+792,Female,62,Master,Financial Analyst,Sales,TechCorp,23,1,150663.01
+793,Male,24,Bachelor,Financial Analyst,Marketing,MarketPro,22,5,138451.19
+794,Female,27,Bachelor,Project Manager,Marketing,MarketPro,17,3,132522.23
+795,Male,26,Bachelor,Business Analyst,IT,Analytics Inc,13,4,113884.46
+796,Male,26,Bachelor,Sales Representative,Finance,Research Labs,14,1,140304.1
+797,Male,44,Bachelor,Sales Representative,Finance,TechCorp,14,5,173758.11
+798,Male,30,PhD,Marketing Manager,Finance,DataSys,5,4,127024.08
+799,Male,56,Master,Financial Analyst,Sales,TechCorp,26,5,210373.33
+800,Male,41,Master,Project Manager,Marketing,FinGroup,14,3,167641.27
+801,Male,63,Bachelor,Marketing Manager,Engineering,TechCorp,35,1,232949.29
+802,Female,56,PhD,Data Scientist,HR,TechCorp,7,4,195951.2
+803,Male,39,Master,Marketing Manager,Finance,Analytics Inc,14,1,142862.92
+804,Male,38,Bachelor,Business Analyst,Finance,DataSys,2,3,129853.74
+805,Female,45,Master,Research Scientist,Operations,FinGroup,12,1,147579.54
+806,Female,24,Master,Product Manager,Marketing,SalesForce,33,1,168478.46
+807,Female,53,Bachelor,Financial Analyst,Marketing,Analytics Inc,23,2,142956.56
+808,Male,56,Bachelor,Research Scientist,Sales,SalesForce,39,1,169240.56
+809,Female,59,Bachelor,Marketing Manager,Sales,Analytics Inc,31,5,208433.57
+810,Male,34,Bachelor,Project Manager,Finance,MarketPro,31,4,159727.85
+811,Male,46,High School,Product Manager,Marketing,ConsultCo,29,2,132580.02
+812,Male,30,PhD,Sales Representative,Engineering,Analytics Inc,12,4,167726.89
+813,Male,25,Master,Software Engineer,HR,Research Labs,0,4,93494.38
+814,Female,35,Bachelor,Product Manager,IT,TechCorp,33,3,182707.49
+815,Female,58,Bachelor,Business Analyst,Marketing,MarketPro,14,3,163524.08
+816,Male,55,Master,Business Analyst,Operations,DataSys,13,2,191191.67
+817,Male,32,Master,Marketing Manager,IT,SalesForce,28,3,171907.55
+818,Male,62,Bachelor,Data Scientist,Marketing,ConsultCo,33,3,167564.44
+819,Female,24,Master,Business Analyst,Research,ConsultCo,17,3,145956.55
+820,Male,49,PhD,Business Analyst,Sales,Analytics Inc,6,4,182966.59
+821,Male,50,Bachelor,Project Manager,Operations,TechCorp,28,2,210978.19
+822,Female,30,Bachelor,Marketing Manager,HR,DataSys,30,4,165263.34
+823,Female,24,Master,Product Manager,Finance,Research Labs,24,5,154995.96
+824,Male,46,Bachelor,Data Scientist,Operations,DataSys,37,4,232532.26
+825,Female,55,Bachelor,Research Scientist,Marketing,TechCorp,13,5,145498.48
+826,Female,33,Bachelor,Software Engineer,Finance,Research Labs,7,1,117171.22
+827,Male,63,Bachelor,Financial Analyst,Marketing,DataSys,26,1,173211.44
+828,Female,30,Master,Sales Representative,Finance,Research Labs,1,5,103686.98
+829,Male,36,Master,Business Analyst,HR,Analytics Inc,16,5,153043.21
+830,Female,61,Bachelor,Marketing Manager,Sales,Analytics Inc,36,4,192997.47
+831,Male,46,PhD,Financial Analyst,HR,TechCorp,13,5,190175.25
+832,Male,26,PhD,Sales Representative,Research,TechCorp,24,2,193440.66
+833,Male,32,PhD,Sales Representative,Engineering,Research Labs,29,1,158763.3
+834,Female,55,Bachelor,Research Scientist,Sales,FinGroup,28,1,197927.2
+835,Male,45,Bachelor,Research Scientist,HR,MarketPro,19,5,138120.18
+836,Female,36,High School,Research Scientist,Research,ConsultCo,20,3,143150.02
+837,Male,59,Master,HR Manager,Engineering,DataSys,21,3,154048.92
+838,Male,29,Bachelor,HR Manager,Research,DataSys,34,5,213597.6
+839,Female,26,Bachelor,Sales Representative,Marketing,FinGroup,36,2,185898.81
+840,Male,47,Bachelor,Research Scientist,IT,FinGroup,15,3,161603.35
+841,Male,39,High School,Project Manager,Marketing,FinGroup,16,5,164915.55
+842,Female,27,Master,Business Analyst,Finance,SalesForce,15,2,145084.08
+843,Male,58,Bachelor,Financial Analyst,Sales,SalesForce,1,2,154385.11
+844,Male,34,Bachelor,Financial Analyst,Marketing,Research Labs,3,4,130269.98
+845,Male,49,Master,HR Manager,Operations,SalesForce,20,2,197706.92
+846,Male,26,PhD,Sales Representative,Research,Analytics Inc,38,3,198349.99
+847,Female,34,Bachelor,Marketing Manager,Sales,Analytics Inc,33,3,148194.51
+848,Female,38,Master,Product Manager,IT,TechCorp,29,5,193152.78
+849,Male,61,High School,Product Manager,Operations,ConsultCo,5,5,124209.37
+850,Female,53,Bachelor,HR Manager,Marketing,Research Labs,16,2,160734.6
+851,Male,50,Master,Marketing Manager,Finance,ConsultCo,38,1,199592.44
+852,Female,24,Bachelor,HR Manager,HR,DataSys,24,4,159452.58
+853,Male,61,Master,Product Manager,Finance,MarketPro,4,1,115778.71
+854,Male,55,Master,Marketing Manager,Operations,TechCorp,4,2,125544.88
+855,Male,61,Master,Research Scientist,Engineering,DataSys,19,2,178379.26
+856,Male,48,Master,Sales Representative,Marketing,DataSys,15,1,180570.82
+857,Male,34,Bachelor,Financial Analyst,Operations,Research Labs,36,4,177340.51
+858,Male,54,High School,Project Manager,Engineering,FinGroup,39,1,181343.03
+859,Female,27,Master,Data Scientist,Engineering,FinGroup,8,5,149851.22
+860,Male,45,Bachelor,Sales Representative,Research,ConsultCo,4,3,133314.19
+861,Female,40,Master,Research Scientist,Sales,TechCorp,1,5,125981.15
+862,Male,37,Master,Product Manager,Research,FinGroup,8,3,133077.07
+863,Female,61,Bachelor,Research Scientist,Marketing,DataSys,35,2,178303.06
+864,Female,49,PhD,HR Manager,Engineering,FinGroup,21,4,226604.04
+865,Female,54,High School,Marketing Manager,IT,SalesForce,21,1,128690.32
+866,Male,62,Bachelor,Financial Analyst,Operations,FinGroup,21,4,174567.19
+867,Male,34,High School,Business Analyst,HR,DataSys,33,1,125602.02
+868,Female,64,Bachelor,HR Manager,Engineering,ConsultCo,28,5,182185.92
+869,Male,46,Bachelor,Sales Representative,Operations,Research Labs,37,5,227998.63
+870,Female,63,Bachelor,HR Manager,IT,TechCorp,32,1,169050.26
+871,Male,57,PhD,Sales Representative,HR,MarketPro,17,4,158916.84
+872,Female,48,Master,Business Analyst,Research,FinGroup,6,1,133620.47
+873,Female,59,Bachelor,Software Engineer,Research,Analytics Inc,0,2,103714.41
+874,Male,28,Bachelor,Financial Analyst,Sales,Analytics Inc,32,5,147601.44
+875,Female,26,Master,Project Manager,Operations,ConsultCo,0,2,119043.34
+876,Male,64,Bachelor,Project Manager,Engineering,DataSys,23,5,216174.92
+877,Female,52,PhD,Data Scientist,Finance,MarketPro,3,5,190067.05
+878,Female,44,PhD,Research Scientist,Research,MarketPro,3,3,165561.9
+879,Male,63,Master,Software Engineer,Research,SalesForce,17,2,189968.83
+880,Male,31,High School,Project Manager,Sales,MarketPro,26,2,117393.44
+881,Male,53,Bachelor,HR Manager,HR,Analytics Inc,31,3,211496.49
+882,Female,64,High School,Research Scientist,Sales,Research Labs,32,4,225364.46
+883,Male,51,Master,Software Engineer,IT,DataSys,27,2,207132.08
+884,Female,60,Master,Marketing Manager,Engineering,DataSys,35,1,205695.28
+885,Female,52,Bachelor,Marketing Manager,Operations,FinGroup,5,3,122363.02
+886,Male,39,PhD,Research Scientist,Marketing,FinGroup,15,2,180962.99
+887,Male,57,Bachelor,Sales Representative,Marketing,FinGroup,33,4,221445.62
+888,Female,23,Bachelor,Sales Representative,Operations,Analytics Inc,22,2,163345.71
+889,Female,35,Bachelor,HR Manager,HR,Analytics Inc,23,5,143137.99
+890,Male,34,Master,Software Engineer,IT,ConsultCo,12,1,118405.36
+891,Male,50,Master,Software Engineer,Research,Analytics Inc,17,3,149517.55
+892,Male,33,Master,Research Scientist,HR,Analytics Inc,12,5,169786.42
+893,Male,60,PhD,Product Manager,Research,Analytics Inc,36,4,202945.0
+894,Male,23,Bachelor,Marketing Manager,Research,Analytics Inc,38,5,152106.16
+895,Female,53,Master,Software Engineer,Marketing,Research Labs,16,5,215896.38
+896,Female,34,Bachelor,Research Scientist,HR,Analytics Inc,14,4,115009.62
+897,Female,48,PhD,Business Analyst,IT,ConsultCo,17,5,212076.26
+898,Female,62,PhD,Data Scientist,Sales,MarketPro,22,3,190175.49
+899,Male,38,Master,Business Analyst,Research,MarketPro,29,2,200049.73
+900,Male,61,Master,Financial Analyst,Finance,SalesForce,33,5,226850.3
+901,Male,52,Bachelor,HR Manager,Finance,Research Labs,3,3,154366.78
+902,Female,55,Bachelor,Software Engineer,Sales,FinGroup,2,2,150991.56
+903,Female,45,PhD,Financial Analyst,Finance,TechCorp,6,2,118134.97
+904,Male,56,Bachelor,Project Manager,Engineering,Analytics Inc,17,5,145278.85
+905,Male,27,Bachelor,Financial Analyst,Research,SalesForce,6,3,102616.36
+906,Female,40,Bachelor,Research Scientist,Sales,TechCorp,39,5,216748.41
+907,Female,51,PhD,Software Engineer,HR,ConsultCo,5,4,186004.73
+908,Male,28,Bachelor,Data Scientist,Research,MarketPro,21,2,137756.75
+909,Male,31,Bachelor,Research Scientist,Sales,SalesForce,0,5,120963.55
+910,Female,62,Master,Research Scientist,Marketing,ConsultCo,3,2,129559.19
+911,Male,53,PhD,HR Manager,IT,SalesForce,28,3,228885.29
+912,Male,55,Bachelor,HR Manager,HR,DataSys,20,1,189909.0
+913,Male,49,Bachelor,Marketing Manager,IT,ConsultCo,25,5,166968.88
+914,Female,36,Bachelor,Marketing Manager,Marketing,MarketPro,13,5,146695.77
+915,Female,51,Bachelor,Sales Representative,Research,MarketPro,8,2,114319.16
+916,Female,58,Bachelor,Product Manager,HR,Research Labs,11,3,158666.47
+917,Female,50,Master,Software Engineer,IT,SalesForce,5,4,150167.01
+918,Female,43,Master,Software Engineer,Finance,Analytics Inc,19,3,142390.58
+919,Female,25,Master,Financial Analyst,IT,MarketPro,23,5,162153.2
+920,Female,41,Bachelor,Software Engineer,Sales,SalesForce,26,4,161520.04
+921,Male,53,PhD,Software Engineer,Research,Research Labs,37,3,223938.58
+922,Male,57,Bachelor,Product Manager,Engineering,Analytics Inc,7,1,140659.6
+923,Male,25,High School,Project Manager,IT,ConsultCo,0,2,68288.85
+924,Male,48,Master,Marketing Manager,HR,Research Labs,23,3,197688.03
+925,Male,38,Bachelor,Marketing Manager,HR,DataSys,6,3,135650.71
+926,Male,33,Master,Data Scientist,Operations,Analytics Inc,18,1,136298.1
+927,Male,43,Bachelor,Software Engineer,IT,SalesForce,21,5,139599.64
+928,Female,38,Master,Product Manager,Research,MarketPro,34,2,204966.98
+929,Female,31,Bachelor,Marketing Manager,Research,MarketPro,29,3,193859.49
+930,Male,22,Bachelor,Product Manager,Marketing,SalesForce,28,4,141577.58
+931,Male,43,PhD,Business Analyst,Operations,SalesForce,21,3,167293.77
+932,Female,47,Bachelor,Project Manager,IT,SalesForce,10,2,119672.95
+933,Male,39,PhD,Software Engineer,Finance,FinGroup,19,3,177293.21
+934,Male,35,Bachelor,Data Scientist,Marketing,Analytics Inc,28,1,134462.1
+935,Female,50,Master,Financial Analyst,Operations,MarketPro,33,3,189437.99
+936,Male,33,Master,Marketing Manager,IT,Analytics Inc,0,3,127299.01
+937,Female,57,Master,Business Analyst,IT,Research Labs,30,4,211977.6
+938,Male,56,Bachelor,Product Manager,Marketing,MarketPro,29,1,170870.72
+939,Female,33,Bachelor,HR Manager,Finance,FinGroup,17,1,127789.18
+940,Female,28,Bachelor,Research Scientist,Operations,SalesForce,16,3,138353.99
+941,Female,50,Bachelor,Software Engineer,IT,DataSys,37,4,163678.56
+942,Male,32,Master,Software Engineer,IT,SalesForce,13,3,118890.76
+943,Female,54,High School,Business Analyst,Operations,ConsultCo,22,3,187858.03
+944,Male,27,PhD,Product Manager,Engineering,SalesForce,24,2,137140.01
+945,Male,36,Master,Sales Representative,Marketing,FinGroup,14,2,155911.89
+946,Male,53,Master,Software Engineer,Marketing,Analytics Inc,21,4,216082.82
+947,Male,32,Master,Sales Representative,HR,MarketPro,2,5,118983.82
+948,Female,44,Bachelor,HR Manager,Finance,SalesForce,18,2,142229.49
+949,Female,47,High School,Business Analyst,Sales,MarketPro,33,5,193182.89
+950,Male,55,Master,Product Manager,Engineering,TechCorp,34,1,228231.35
+951,Male,55,Master,Product Manager,Operations,Research Labs,0,2,158862.9
+952,Female,50,Bachelor,Project Manager,Operations,Analytics Inc,20,2,175332.05
+953,Male,25,Bachelor,Research Scientist,Operations,MarketPro,28,4,134378.31
+954,Female,38,Bachelor,Marketing Manager,Engineering,DataSys,5,5,141999.0
+955,Male,56,PhD,Marketing Manager,IT,Research Labs,36,2,210178.48
+956,Male,34,Master,Financial Analyst,Operations,ConsultCo,0,2,112663.97
+957,Female,62,Bachelor,Data Scientist,Operations,ConsultCo,0,4,116391.63
+958,Male,60,High School,Business Analyst,Finance,DataSys,26,4,159509.32
+959,Female,36,Bachelor,HR Manager,Research,SalesForce,20,5,179709.08
+960,Male,50,Bachelor,Product Manager,Research,Research Labs,15,1,142329.61
+961,Male,50,Bachelor,Research Scientist,HR,MarketPro,39,1,177688.33
+962,Male,32,Master,Sales Representative,HR,Research Labs,25,3,159252.47
+963,Female,53,High School,Business Analyst,Operations,SalesForce,15,2,163271.65
+964,Male,23,Bachelor,Financial Analyst,Finance,FinGroup,27,5,178135.14
+965,Male,35,PhD,Business Analyst,Operations,Analytics Inc,0,2,113615.77
+966,Male,41,Bachelor,Financial Analyst,HR,DataSys,35,5,166012.14
+967,Male,43,High School,Product Manager,Engineering,SalesForce,9,5,122508.7
+968,Female,32,Master,Data Scientist,Engineering,FinGroup,16,5,185760.11
+969,Female,48,PhD,Financial Analyst,IT,Research Labs,22,2,187939.67
+970,Male,24,Bachelor,Product Manager,Sales,Research Labs,6,4,117553.48
+971,Female,38,High School,Product Manager,Research,SalesForce,6,2,114241.32
+972,Male,49,Master,Data Scientist,Finance,MarketPro,14,5,162782.74
+973,Male,50,Bachelor,Marketing Manager,Marketing,Research Labs,33,3,214462.98
+974,Male,42,PhD,Business Analyst,Research,MarketPro,3,1,134238.83
+975,Female,37,Bachelor,Software Engineer,Marketing,MarketPro,13,5,125311.48
+976,Female,58,PhD,Software Engineer,Sales,Analytics Inc,13,3,152441.06
+977,Female,41,Bachelor,Sales Representative,Sales,MarketPro,15,4,153226.29
+978,Female,27,Master,Sales Representative,Operations,TechCorp,6,5,157400.16
+979,Female,40,Master,Software Engineer,HR,Analytics Inc,31,3,172664.74
+980,Female,26,Bachelor,HR Manager,Sales,FinGroup,18,5,168729.02
+981,Female,24,Bachelor,Software Engineer,Sales,FinGroup,1,2,106141.27
+982,Female,22,Bachelor,Sales Representative,Marketing,Research Labs,9,3,103399.37
+983,Female,59,Bachelor,Research Scientist,HR,Research Labs,16,2,131140.34
+984,Male,36,Bachelor,Sales Representative,Sales,MarketPro,36,2,149651.53
+985,Female,55,Master,HR Manager,Research,Analytics Inc,11,3,176806.41
+986,Female,56,Bachelor,Business Analyst,IT,Analytics Inc,5,1,115262.69
+987,Female,46,Bachelor,Software Engineer,Sales,TechCorp,21,3,154606.86
+988,Female,45,Master,Data Scientist,IT,MarketPro,31,1,182123.7
+989,Female,33,Bachelor,Research Scientist,HR,TechCorp,19,5,170069.21
+990,Female,39,High School,Product Manager,Operations,ConsultCo,0,5,96363.34
+991,Female,36,PhD,HR Manager,Finance,MarketPro,5,3,135719.07
+992,Female,37,Master,Sales Representative,HR,DataSys,18,5,166996.9
+993,Female,48,Master,Data Scientist,Marketing,DataSys,17,4,174808.9
+994,Female,29,PhD,Financial Analyst,Finance,SalesForce,5,2,145427.41
+995,Female,46,Bachelor,Marketing Manager,Research,MarketPro,32,2,156360.83
+996,Male,38,Bachelor,Software Engineer,Engineering,Analytics Inc,22,1,165100.49
+997,Male,50,Bachelor,Marketing Manager,IT,Research Labs,22,5,192810.1
+998,Female,29,Master,HR Manager,IT,FinGroup,25,1,157441.64
+999,Female,36,Bachelor,Financial Analyst,IT,SalesForce,12,2,140375.45
+1000,Male,48,Master,Financial Analyst,HR,Research Labs,6,2,135072.99
